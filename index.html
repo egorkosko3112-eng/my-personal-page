@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моя особиста сторінка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+
+<header>
+    <h1>Моя особиста сторінка</h1>
+    <button onclick="toggleTheme()">Перемкнути тему</button>
+</header>
+
+<main>
+    <section class="card">
+        <h2>Про мене</h2>
+        <p><strong>Ім’я:</strong> Єгор Коско</p>
+        <p><strong>Email:</strong> egorkosko3112@gmail.com</p>
+        <p><strong>3 слова про мене:</strong> відповідальний, спокійний, наполегливий</p>
+    </section>
+
+    <section class="card">
+        <h2>Предмети минулого семестру</h2>
+        <table>
+            <tr>
+                <th>Предмет</th>
+                <th>Викладач</th>
+                <th>Оцінка</th>
+            </tr>
+            <tr>
+                <td>Алгоритмізація та програмування</td>
+                <td>Сенько</td>
+                <td>90</td>
+            </tr>
+            <tr>
+                <td>Програмування Gui</td>
+                <td>Рикова</td>
+                <td>82</td>
+            </tr>
+            <tr>
+                <td>Технологія програмування<section class="card">
+                <td>Шаповалова</td>
+                <td>75</td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="card">
+        <h2>Улюблені фільми / ТВ-шоу</h2>
+        <ol>
+            <li><a href="https://www.imdb.com/title/tt0133093/" target="_blank">The Matrix</a></li>
+            <li><a href="https://www.imdb.com/title/tt0944947/" target="_blank">Game of Thrones</a></li>
+            <li><a href="https://www.imdb.com/title/tt0232500/" target="_blank">The Fast and the Furious</a></li>
+            <li><a href="https://www.imdb.com/title/tt1392170/" target="_blank">The Hunger Games</a></li>
+            <li><a href="https://www.imdb.com/title/tt1790864/" target="_blank">The Maze Runner</a></li>
+        </ol>
+    </section>
+
+    <section class="card moods">
+        <h2>Мої настрої</h2>
+        <div class="mood-gallery">
+            <div>
+                <img src="images/happy.jpg" alt="Щасливий настрій">
+                <p>Щасливий</p>
+            </div>
+            <div>
+                <img src="images/sad.jpg" alt="Сумний настрій">
+                <p>Сумний</p>
+            </div>
+            <div>
+                <img src="images/now.jpg" alt="Настрій зараз">
+                <p>Зараз</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Улюблена цитата</h2>
+        <blockquote>
+            “The only way to do great work is to love what you do.”
+            <br>
+            <span>— Steve Jobs</span>
+        </blockquote>
+    </section>
+
+    <section class="card">
+    <h2>Місце, де я живу</h2>
+
+    <p>
+        Я живу в Гетеборг — другому за величиною місті Швеції.
+        Місто відоме своїм великим морським портом, красивими парками,
+        сучасною архітектурою та високим рівнем життя. Гетеборг розташований
+        на західному узбережжі Швеції і є важливим культурним та промисловим центром країни.
+    </p>
+
+    <iframe
+        src="https://www.google.com/maps?q=Gothenburg,Sweden&output=embed"
+        width="100%"
+        height="300"
+        style="border:0;"
+        allowfullscreen=""
+        loading="lazy">
+    </iframe>
+</section>
+
+    <section class="card">
+        <h2>Слайд-шоу: моє місто</h2>
+        <div class="slideshow">
+            <img id="slide" src="images/city1.jpg" alt="Слайд-шоу міста">
+            <div>
+                <button onclick="prevSlide()">Назад</button>
+                <button onclick="nextSlide()">Вперед</button>
+            </div>
+        </div>
+    </section>
+
+    <section class="card">
+        <h2>Мій улюблений проєкт</h2>
+        <p>
+            Перейдіть на сторінку з описом мого улюбленого проєкту та 3D-моделлю.
+        </p>
+        <a class="project-link" href="project.html">Відкрити сторінку проєкту</a>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Єгор Коско</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
